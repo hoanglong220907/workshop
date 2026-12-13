@@ -13,7 +13,16 @@
 <div class="footer">LOGISTICS TYCOON MULTIPLAYER · FIREBASE REALTIME DATABASE · EDUCATIONAL MVP</div></div>
 <script type="module">
 import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";import{getDatabase,ref,set,get,update,onValue}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";import{getAuth,signInAnonymously}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-/* DÁN firebaseConfig THẬT TỪ FIREBASE CONSOLE VÀO ĐÂY */
+const firebaseConfig={
+  apiKey:"AIzaSyDoyYhkdNcwwwkdEBkAucM5hChmtDVv814",
+  authDomain:"long-cdc55.firebaseapp.com",
+  databaseURL:"https://long-cdc55-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId:"long-cdc55",
+  storageBucket:"long-cdc55.firebasestorage.app",
+  messagingSenderId:"604131314982",
+  appId:"1:604131314982:web:ea8946e2264406587f45e7",
+  measurementId:"G-TKZ7SGDHYM"
+};
 const firebaseConfig={apiKey:"PASTE_API_KEY",authDomain:"PASTE_PROJECT.firebaseapp.com",databaseURL:"https://PASTE_PROJECT-default-rtdb.firebaseio.com",projectId:"PASTE_PROJECT",storageBucket:"PASTE_PROJECT.appspot.com",messagingSenderId:"PASTE_SENDER_ID",appId:"PASTE_APP_ID"};
 const configured=!Object.values(firebaseConfig).some(v=>String(v).includes("PASTE_"));let db=null,user=null,role=null,roomCode=null,teamId=null,roomData=null,unsub=null,pickedTechs=[],pickedChoice=null;
 const $=id=>document.getElementById(id),techs=[{id:"ai",name:"AI / Machine Learning",desc:"Dự báo nhu cầu, tối ưu tuyến và phân bổ nguồn lực.",cost:28},{id:"blockchain",name:"Blockchain",desc:"Minh bạch dữ liệu, xác thực giao dịch và truy xuất.",cost:22},{id:"twin",name:"Digital Twin",desc:"Mô phỏng kho bãi, cảng và kịch bản vận hành.",cost:30},{id:"iot",name:"IoT / Robotics",desc:"Theo dõi thời gian thực và tự động hóa.",cost:25}];
